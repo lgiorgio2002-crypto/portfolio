@@ -12,9 +12,7 @@
 <meta property="og:image" content="https://lgiorgio2002-crypto.github.io/portfolio/surf.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%230b1f3a%22/%3E%3Cg%20fill%3D%22%238fd3e8%22%3E%3Crect%20x%3D%225%22%20y%3D%2210%22%20width%3D%222.4%22%20height%3D%2216%22/%3E%3Crect%20x%3D%2210%22%20y%3D%226%22%20width%3D%222.4%22%20height%3D%2220%22/%3E%3Crect%20x%3D%2215%22%20y%3D%2212%22%20width%3D%222.4%22%20height%3D%2214%22/%3E%3Crect%20x%3D%2220%22%20y%3D%228%22%20width%3D%222.4%22%20height%3D%2218%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2214%22%20width%3D%222.4%22%20height%3D%2212%22/%3E%3C/g%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&family=Marcellus&family=Figtree:wght@400;500&display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 html, body { margin: 0; }
 img { max-width: 100%; }
@@ -97,6 +95,9 @@ button { font: inherit; color: inherit; }
 .ticks button i { display: block; width: 2px; height: 8px; background: var(--foam); opacity: .55; transition: height .35s, opacity .35s; }
 .ticks button[aria-current="true"] i { height: 24px; opacity: 1; }
 .ticks button:hover i { opacity: 1; height: 16px; }
+.legal { position: absolute; z-index: 60; right: calc(var(--gr) + 92px); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); text-decoration: none; opacity: .8; transition: color .4s; }
+.legal:hover { opacity: 1; text-decoration: underline; }
+.app.low-ink .legal { display: none; }  /* the contact scene has its own link in the text */
 .counter { position: absolute; z-index: 60; right: var(--gr); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); font-variant-numeric: tabular-nums; transition: color .4s; }
 
 #wipe { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 70; pointer-events: none; display: block; }
@@ -310,7 +311,7 @@ button { font: inherit; color: inherit; }
     </a>
     <span class="where label" id="where">Shore</span>
     <div class="right">
-      <a class="label" href="https://www.linkedin.com/in/lorenzo-giorgio/" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-goatcounter-click="click-linkedin-header" class="label" href="https://www.linkedin.com/in/lorenzo-giorgio/" target="_blank" rel="noopener">LinkedIn</a>
       <button class="pill" type="button" data-go="6">Contact</button>
     </div>
   </header>
@@ -412,7 +413,7 @@ button { font: inherit; color: inherit; }
           <li class="a-in">Sizes itself to each computer's memory and speed &middot; 846 unit tests</li>
         </ul>
         <div class="also a-in">
-          <div><span class="label acc">Also built</span><h3>FantaScore</h3><p>Auction assistant, 490 players, used live at a real draft. <a href="https://github.com/lgiorgio2002-crypto/FantaScore" target="_blank" rel="noopener">GitHub &rarr;</a></p></div>
+          <div><span class="label acc">Also built</span><h3>FantaScore</h3><p>Auction assistant, 490 players, used live at a real draft. <a data-goatcounter-click="click-fantascore-github" href="https://github.com/lgiorgio2002-crypto/FantaScore" target="_blank" rel="noopener">GitHub &rarr;</a></p></div>
           <div><span class="label acc">Also written</span><h3>Rollout framework</h3><p>Five decisions for getting a team to adopt a new tool.</p></div>
         </div>
       </div>
@@ -449,20 +450,21 @@ button { font: inherit; color: inherit; }
       <div class="contact-grid">
         <div class="a-in">
           <span class="label">Write to me</span>
-          <div class="line"><span class="val" id="email">lorenzo.giorgio2708@gmail.com</span><button class="copy" type="button" id="copyEmail">Copy</button></div>
+          <div class="line"><span class="val" id="email">lorenzo.giorgio2708@gmail.com</span><button data-goatcounter-click="click-copy-email" class="copy" type="button" id="copyEmail">Copy</button></div>
           <div class="book">
-            <a class="pill" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Interview%20with%20Lorenzo%20Giorgio&amp;details=Interview%20request%20sent%20from%20Lorenzo%20Giorgio%27s%20portfolio.%20Pick%20a%20time%20that%20suits%20you%3B%20Lorenzo%20receives%20the%20invite%20and%20confirms.&amp;add=lorenzo.giorgio2708%40gmail.com" target="_blank" rel="noopener">Schedule an interview</a>
-            <button class="copy" type="button" id="mailMe" aria-expanded="false" aria-controls="mailOpts">Email me</button>
+            <a data-goatcounter-click="click-schedule-interview" class="pill" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Interview%20with%20Lorenzo%20Giorgio&amp;details=Interview%20request%20sent%20from%20Lorenzo%20Giorgio%27s%20portfolio.%20Pick%20a%20time%20that%20suits%20you%3B%20Lorenzo%20receives%20the%20invite%20and%20confirms.&amp;add=lorenzo.giorgio2708%40gmail.com" target="_blank" rel="noopener">Schedule an interview</a>
+            <button data-goatcounter-click="click-email-me" class="copy" type="button" id="mailMe" aria-expanded="false" aria-controls="mailOpts">Email me</button>
           </div>
           <div class="mailopts" id="mailOpts" hidden>
             <span class="label">Open in</span>
-            <a class="copy" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=lorenzo.giorgio2708%40gmail.com&amp;su=Interview%20-%20Lorenzo%20Giorgio%20portfolio&amp;body=Hi%20Lorenzo%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20schedule%20an%20interview.%0A%0A" target="_blank" rel="noopener">Gmail</a>
-            <a class="copy" href="https://outlook.office.com/mail/deeplink/compose?to=lorenzo.giorgio2708%40gmail.com&amp;subject=Interview%20-%20Lorenzo%20Giorgio%20portfolio&amp;body=Hi%20Lorenzo%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20schedule%20an%20interview.%0A%0A" target="_blank" rel="noopener">Outlook</a>
-            <a class="copy" href="mailto:lorenzo.giorgio2708@gmail.com?subject=Interview%20-%20Lorenzo%20Giorgio%20portfolio&amp;body=Hi%20Lorenzo%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20schedule%20an%20interview.%0A%0A">Mail app</a>
+            <a data-goatcounter-click="click-mail-gmail" class="copy" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=lorenzo.giorgio2708%40gmail.com&amp;su=Interview%20-%20Lorenzo%20Giorgio%20portfolio&amp;body=Hi%20Lorenzo%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20schedule%20an%20interview.%0A%0A" target="_blank" rel="noopener">Gmail</a>
+            <a data-goatcounter-click="click-mail-outlook" class="copy" href="https://outlook.office.com/mail/deeplink/compose?to=lorenzo.giorgio2708%40gmail.com&amp;subject=Interview%20-%20Lorenzo%20Giorgio%20portfolio&amp;body=Hi%20Lorenzo%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20schedule%20an%20interview.%0A%0A" target="_blank" rel="noopener">Outlook</a>
+            <a data-goatcounter-click="click-mail-app" class="copy" href="mailto:lorenzo.giorgio2708@gmail.com?subject=Interview%20-%20Lorenzo%20Giorgio%20portfolio&amp;body=Hi%20Lorenzo%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20schedule%20an%20interview.%0A%0A">Mail app</a>
           </div>
           <div class="links">
-            <a href="https://www.linkedin.com/in/lorenzo-giorgio/" target="_blank" rel="noopener">LinkedIn &mdash; linkedin.com/in/lorenzo-giorgio</a>
-            <a href="https://app.notion.com/p/Lorenzo-Giorgio-Portfolio-361b97d09a8c808382e4de864eb82fee" target="_blank" rel="noopener">Full case library (Notion)</a>
+            <a data-goatcounter-click="click-linkedin-contact" href="https://www.linkedin.com/in/lorenzo-giorgio/" target="_blank" rel="noopener">LinkedIn &mdash; linkedin.com/in/lorenzo-giorgio</a>
+            <a data-goatcounter-click="click-linkedin-chat" href="https://www.linkedin.com/messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAAEDGR6oBh6b4ZyjAUXfkLc-keACjoZ0wxqg&amp;recipient=ACoAAEDGR6oBh6b4ZyjAUXfkLc-keACjoZ0wxqg" target="_blank" rel="noopener">Networking &mdash; chat with me on LinkedIn</a>
+            <a data-goatcounter-click="click-notion-library" href="https://app.notion.com/p/Lorenzo-Giorgio-Portfolio-361b97d09a8c808382e4de864eb82fee" target="_blank" rel="noopener">Full case library (Notion)</a>
           </div>
         </div>
         <div class="a-in"><span class="label">Education</span><ul>
@@ -476,11 +478,12 @@ button { font: inherit; color: inherit; }
           <li>Claude API &middot; Claude Code<small>Anthropic; Google PM, Data Analytics, AI Essentials</small></li>
           <li>Italian, English C2<small>French B1 &middot; Portuguese B1</small></li></ul></div>
       </div>
-      <p class="label fine a-in">Built by Lorenzo with Claude Code, Motion and Three.js &middot; numbers and identifying details adjusted for confidentiality</p>
+      <p class="label fine a-in">Built by Lorenzo with Claude Code, Motion and Three.js &middot; numbers and identifying details adjusted for confidentiality &middot; <a href="privacy.html">Privacy &amp; cookies</a></p>
     </div></div>
   </section>
 
   <nav class="ticks" id="ticks" aria-label="Scenes"></nav>
+  <a class="legal label" href="privacy.html">Privacy &amp; cookies</a>
   <span class="counter label" id="counter">01 / 07</span>
   <canvas id="wipe" aria-hidden="true"></canvas>
   <div class="tcard" id="tcard" aria-hidden="true"><span class="label" id="tnum"></span><span class="tname" id="tname"></span></div>
@@ -549,8 +552,10 @@ button { font: inherit; color: inherit; }
   </figure>
 </template>
 
-<script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="vendor/motion.js"></script>
+<script src="vendor/three.min.js"></script>
+<!-- GoatCounter, cookieless statistics. Set data-goatcounter to https://CODE.goatcounter.com/count ; while empty, nothing is sent. -->
+<script data-goatcounter="" src="vendor/count.js"></script>
 <script>
 (function () {
   "use strict";
@@ -1068,6 +1073,8 @@ button { font: inherit; color: inherit; }
     if (to === current || busy) return;
     var from = current, down = to > from;
     current = to; markNav(to);
+    // how far visitors get: one event per scene (GoatCounter counts it once per visit)
+    if (to > 0 && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ event: true, path: "scene-" + scenes[to].getAttribute("data-name"), title: scenes[to].getAttribute("data-label") });
     if (push !== false) { try { history.replaceState(null, "", "#" + scenes[to].getAttribute("data-name")); } catch (e) {} }
     function swap() { scenes[from].classList.remove("active"); scenes[to].classList.add("active"); enter(scenes[to], to); if (!live) drawStatic(); }
     if (!live) { swap(); return; }
